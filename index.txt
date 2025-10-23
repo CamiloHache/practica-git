@@ -1,3 +1,4 @@
 Proyecto de práctica Git
 Autor: Camilo
 Fecha: Octubre 2025
+Nueva línea agregada en el segundo commit.
